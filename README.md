@@ -1,339 +1,153 @@
-<!-- ========================================================= -->
-<!--                       HERO BANNER                         -->
-<!-- ========================================================= -->
-<a href="https://ikhsan.vibedev.web.id">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Zagan%20Jade&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20Developer%20%E2%80%A2%20Night%20Coder%20%E2%80%A2%20Coffee%20Engineer&descSize=18&descAlignY=60&descAlign=50" width="100%" alt="header"/>
-</a>
-
-<!-- ========================================================= -->
-<!--                         TYPING                            -->
-<!-- ========================================================= -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=38BDF8&center=true&vCenter=true&width=860&lines=Hi+there%2C+I'm+Muhammad+Ikhsanudin+Arsalan+%F0%9F%91%8B;Fullstack+Developer+%E2%9A%A1+AI+%26+LLM+Enthusiast;Frontend+%E2%86%92+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Tailwind;Backend+%E2%86%92+Laravel+%E2%80%A2+Node.js+%E2%80%A2+Go+%E2%80%A2+Python+%E2%80%A2+PostgreSQL;Building+LLM-powered+tools+with+Gemini%2C+Claude+%26+OpenAI;Always+learning.+Always+shipping." alt="typing"/>
-</p>
-
-<!-- ========================================================= --->
-<!--                      QUICK BADGES                         --->
-<!-- ========================================================= --->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ZaganJade&label=PROFILE+VIEWS&color=38BDF8&style=for-the-badge" alt="views"/>
-  <a href="https://github.com/ZaganJade?tab=followers">
-    <img src="https://img.shields.io/github/followers/ZaganJade?color=8B5CF6&style=for-the-badge&logo=github&label=FOLLOWERS" alt="followers"/>
-  </a>
-  <a href="https://github.com/ZaganJade?tab=repositories">
-    <img src="https://img.shields.io/github/stars/ZaganJade?color=FBBF24&style=for-the-badge&logo=github&label=STARS" alt="stars"/>
-  </a>
+  <a href="https://zaganrouter.cloud"><img src="assets/hero.svg" width="100%" alt="Zagan Jade. Muhammad Ikhsanudin Arsalan, Founder and Developer of zaganrouter.cloud"/></a>
 </p>
 
 <p align="center">
-  <a href="https://ikhsan.vibedev.web.id" target="_blank">
-    <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-ikhsan.vibedev.web.id-0ea5e9?style=for-the-badge&labelColor=0D1117" alt="portfolio"/>
-  </a>
-  <a href="mailto:ikhsanarsalan@gmail.com">
-    <img src="https://img.shields.io/badge/%F0%9F%93%A8%20Email-ikhsanarsalan%40gmail.com-8B5CF6?style=for-the-badge&labelColor=0D1117" alt="email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-ikhsanudin-arsalan-b60869288/" target="_blank">
-    <img src="https://img.shields.io/badge/%F0%9F%92%BC%20Let's%20Work-Available-22C55E?style=for-the-badge&labelColor=0D1117" alt="available"/>
-  </a>
+  <a href="https://zaganrouter.cloud"><img src="https://img.shields.io/badge/zaganrouter.cloud-1458E8?style=for-the-badge" alt="zaganrouter.cloud"/></a>
+  <a href="https://ikhsan.vibedev.web.id"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/muhammad-ikhsanudin-arsalan-29a03b403/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:ikhsanarsalan@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
----
+## About Me
 
-<!-- ========================================================= -->
-<!--                         ABOUT                             -->
-<!-- ========================================================= -->
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9d1_200d_1f4bb/512.gif" width="26"/> &nbsp;About Me
+I'm **Muhammad Ikhsanudin Arsalan**, a full-stack engineer from Indonesia and the founder and developer of **[zaganrouter.cloud](https://zaganrouter.cloud)**. I build web apps, mobile apps, and LLM products, and I run the servers behind them.
 
-```ts
-const zagan = {
-  name      : "Muhammad Ikhsanudin Arsalan",
-  alias     : "Zagan Jade",
-  role      : "Fullstack Developer  |  AI & LLM Enthusiast",
-  location  : "Indonesia 🇮🇩",
-  frontend  : ["TypeScript", "React", "Next.js", "Vue", "Laravel",
-               "Inertia.js", "Livewire", "Alpine.js", "Filament",
-               "Flutter", "Tailwind CSS", "Three.js", "GSAP"],
-  backend   : ["Laravel", "Node.js", "Go", "Python",
-               "PostgreSQL", "MySQL", "Supabase", "Firebase", "Redis"],
-  ai        : ["Gemini", "Claude", "OpenAI", "OpenRouter",
-               "MCP Protocol", "Prompt Engineering", "Vector Embeddings"],
-  building  : ["ZaganRouter (AI gateway SaaS)", "Hermes Panel (VPS control panel)", "JadeNode (cloud marketplace)"],
-  fuel      : "coffee ☕ + lofi 🎵 + midnight 🌙",
-};
-```
+## Featured Work
 
-> 🧑‍💻 **Fullstack by trade, AI-curious by obsession.**
-> I build end-to-end web products — from **database schema → API → pixel-perfect UI** —
-> and I'm deeply enthusiastic about **AI / LLM-based tooling**: wrapping models,
-> engineering prompts, wiring up MCP servers, and shipping real features with
-> Gemini, Claude, and OpenAI. If it talks to an LLM, I probably want to build it.
+### AI & LLM
 
----
+<a href="https://zaganrouter.cloud"><img src="assets/work/zaganrouter.webp" width="100%" alt="ZaganRouter home page: one endpoint for every AI model"/></a>
 
-<!-- ========================================================= -->
-<!--                      CAPABILITIES                         -->
-<!-- ========================================================= -->
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e9/512.gif" width="26"/> &nbsp;What I Do
+**[ZaganRouter](https://zaganrouter.cloud)** · Founder & Developer<br/>
+GPT, Claude, Qwen, DeepSeek, GLM, and more through one endpoint and one API key. 850+ commits and 110+ production deploys since June 2026.<br/>
+<sub>Next.js · NestJS · Fastify · Go · PostgreSQL · Redis</sub>
 
-<table>
-  <tr>
-    <td align="center" width="20%">
-      <h3>01 · Web</h3>
-      <sub>Next.js · React · TypeScript<br/>Tailwind · Framer Motion</sub><br/><br/>
-      <sub>Cinematic web experiences with fluid animation and millisecond-tuned performance.</sub>
-    </td>
-    <td align="center" width="20%">
-      <h3>02 · Mobile</h3>
-      <sub>Flutter · Dart · Firebase<br/>REST APIs</sub><br/><br/>
-      <sub>One codebase, iOS + Android, polished down to the last gesture.</sub>
-    </td>
-    <td align="center" width="20%">
-      <h3>03 · Full-Stack</h3>
-      <sub>Node.js · PHP · Laravel<br/>PostgreSQL · MySQL</sub><br/><br/>
-      <sub>End-to-end systems with clean APIs and deploy pipelines that ship on the first try.</sub>
-    </td>
-    <td align="center" width="20%">
-      <h3>04 · UI / UX</h3>
-      <sub>Figma · Design Systems<br/>Prototyping · Motion</sub><br/><br/>
-      <sub>Draft in Figma, prototype in code, make sure every pixel has intent.</sub>
-    </td>
-    <td align="center" width="20%">
-      <h3>05 · DevOps</h3>
-      <sub>Git · GH Actions<br/>Docker · Vercel · CI/CD</sub><br/><br/>
-      <sub>Good infrastructure is invisible — that's the point.</sub>
-    </td>
-  </tr>
-</table>
+### Mobile
 
----
+<p><img src="assets/work/jagoan-tegalsari.webp" width="100%" alt="Jagoan Tegalsari app screens: inspection dashboard, risk map, area detail, and inspection result"/></p>
 
-<!-- ========================================================= -->
-<!--                       TECH STACK                          -->
-<!-- ========================================================= -->
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="26"/> &nbsp;Tech Stack
+**Jagoan Tegalsari** · Team project, in development<br/>
+Field app for mosquito-larvae inspections, with offline sync, a risk heatmap, and AI photo detection.<br/>
+<sub>Flutter · Go · PostgreSQL · YOLO</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%20Role-Fullstack%20Developer-0ea5e9?style=for-the-badge&labelColor=0D1117" alt="fullstack"/>
-  <img src="https://img.shields.io/badge/%F0%9F%A4%96%20Enthusiast-AI%20%26%20LLM%20Based%20Tooling-8B5CF6?style=for-the-badge&labelColor=0D1117" alt="AI enthusiast"/>
-</p>
-
-<sub><i>Mirrored from <a href="https://ikhsan.vibedev.web.id">ikhsan.vibedev.web.id</a> — same 5 categories my portfolio uses.</i></sub>
-
-<div align="center">
-
-### 🎨 Frontend
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vue-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpinedotjs&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Filament-F59E0B?style=for-the-badge&logo=filament&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black"/>
-</p>
-
-### 🤖 AI & LLMs
-<sub><i>My biggest playground — wrapping models, engineering prompts, and wiring up MCP servers.</i></sub>
-<p>
-  <img src="https://img.shields.io/badge/AI_Integration-6366F1?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Prompt_Engineering-EC4899?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI_Wrapping-F43F5E?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI_CLI-0D1117?style=for-the-badge&logo=windowsterminal&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenRouter-000000?style=for-the-badge&logo=openrouter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI_/_GPT-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kimi_(Moonshot)-0D1117?style=for-the-badge&logo=moonrepo&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GLM-0EA5E9?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MiniMax-F59E0B?style=for-the-badge&logo=lightning&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vector_Embeddings-10B981?style=for-the-badge&logo=pinecone&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MCP_Protocol-7C3AED?style=for-the-badge&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LM_Studio-0D1117?style=for-the-badge&logo=lmms&logoColor=white"/>
-</p>
-
-### ⚙️ Backend
-<p>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-</p>
-
-### 🧰 Tools & DevOps
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/WSL-4D4D4D?style=for-the-badge&logo=windows11&logoColor=white"/>
-  <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/aaPanel-20B2AA?style=for-the-badge&logo=serverfault&logoColor=white"/>
-  <img src="https://img.shields.io/badge/pi_CLI-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Antigravity-7C3AED?style=for-the-badge&logo=rocket&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenSpec-0EA5E9?style=for-the-badge&logo=openapiinitiative&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BMAD-EC4899?style=for-the-badge&logo=atom&logoColor=white"/>
-</p>
-
-### 🎭 Design
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Motion_Design-F97316?style=for-the-badge&logo=framer&logoColor=white"/>
-  <img src="https://img.shields.io/badge/UI%2FUX-FF4785?style=for-the-badge&logo=storybook&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Design_Systems-06B6D4?style=for-the-badge&logo=storybook&logoColor=white"/>
-</p>
-
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/-Problem%20Solver-38BDF8?style=for-the-badge&labelColor=0D1117"/>
-  <img src="https://img.shields.io/badge/-Night%20Coder%20%F0%9F%8C%99-8B5CF6?style=for-the-badge&labelColor=0D1117"/>
-  <img src="https://img.shields.io/badge/-Coffee%20Lover%20%E2%98%95-FBBF24?style=for-the-badge&labelColor=0D1117"/>
-</p>
-
----
-
-<!-- ========================================================= -->
-<!--                     FEATURED PROJECTS                     -->
-<!-- ========================================================= -->
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="26"/> &nbsp;Featured Projects
+### Full-Stack
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🌌 Cinematic Portfolio</h3>
-      <p align="center">
-        <a href="https://github.com/ZaganJade/portofolio">
-          <img src="assets/pin-portofolio.svg" />
-        </a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/R3F-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white"/>
-        <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black"/>
-      </p>
-      <p align="center"><sub>
-        Live at <a href="https://ikhsan.vibedev.web.id"><b>ikhsan.vibedev.web.id</b></a><br/>
-        Motion-rich dark UI, 3D hero via React Three Fiber,<br/>
-        Lenis smooth scroll, and data-driven content files.
-      </sub></p>
+      <img src="assets/work/desakta.webp" width="100%" alt="DESAKTA admin dashboard with request counts and recent activity"/><br/>
+      <b>DESAKTA</b> · Team project<br/>
+      Village letters requested online and issued as signed PDFs.<br/>
+      <sub>Laravel · Vue · MySQL</sub>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🚨 ResQ — Disaster Response <sub>(Hackathon)</sub></h3>
-      <p align="center">
-        <a href="https://github.com/ZaganJade/Hackathon-ResQ">
-          <img src="assets/pin-hackathon-resq.svg" />
-        </a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-        <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black"/>
-      </p>
-      <p align="center"><sub>
-        Disaster-response platform with a <b>Python BMKG scraper</b><br/>
-        feeding a <b>Laravel 12</b> app. Deployed via <b>Docker + K8s</b><br/>
-        CronJobs. Built during a 48-hour hackathon.
-      </sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎫 E-Ticketing Helpdesk <sub>(Mobile + API)</sub></h3>
-      <p align="center">
-        <a href="https://github.com/ZaganJade/E-Ticketing_Helpdesk-MobileApp">
-          <img src="assets/pin-eticketing.svg" />
-        </a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Gin-00ADD8?style=flat-square&logo=go&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
-        <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white"/>
-      </p>
-      <p align="center"><sub>
-        Full-stack ticketing system: <b>Flutter</b> client (Bloc · GoRouter ·<br/>
-        shadcn_ui · Supabase) + <b>Go + Gin</b> API in <b>Clean Architecture</b><br/>
-        with JWT auth and Google Wire DI.
-      </sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🛒 Workshop Laravel — E-Commerce</h3>
-      <p align="center">
-        <a href="https://github.com/ZaganJade/Workshop-Laravel">
-          <img src="assets/pin-workshop-laravel.svg" />
-        </a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Midtrans-008ECC?style=flat-square&logo=stripe&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
-        <img src="https://img.shields.io/badge/DomPDF-CB3837?style=flat-square&logo=adobeacrobatreader&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Vite_7-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-      </p>
-      <p align="center"><sub>
-        Production-style workshop project — <b>Laravel 12</b> storefront<br/>
-        with <b>Midtrans</b> payments, <b>Socialite</b> OAuth,<br/>
-        and <b>DomPDF</b> invoice generation.
-      </sub></p>
+      <img src="assets/work/sikas-syariah.webp" width="100%" alt="SIKAS Syariah dashboard with balance, cash flow, and recent transactions"/><br/>
+      <b>SIKAS Syariah</b> · Team project, v2.2.2<br/>
+      Offline Windows bookkeeping for small businesses.<br/>
+      <sub>Python · Qt · SQLite</sub>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/ZaganJade?tab=repositories">
-    <img src="https://img.shields.io/badge/%E2%9E%9E%20See%20all%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="all repos"/>
-  </a>
-</p>
+### DevOps
 
----
+<a href="https://github.com/ZaganJade/Server_Hermes-Panel"><img src="assets/work/hermes-panel.webp" width="100%" alt="Hermes Panel landing page, a server panel for Laravel projects"/></a>
 
-<!-- ========================================================= -->
-<!--                       NOW / FOCUS                         -->
-<!-- ========================================================= -->
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="26"/> &nbsp;What I'm Working On
+**[Hermes Panel](https://github.com/ZaganJade/Server_Hermes-Panel)** · Open source<br/>
+One panel for every Laravel project on a VPS: database, files, terminal, queues, logs, and monitoring.<br/>
+<sub>Laravel · Alpine.js · Tailwind CSS</sub>
 
-```yaml
-now:
-  - 🔀  Building ZaganRouter — OpenAI-compatible AI gateway & SaaS
-         Fastify data plane · NestJS control plane · Next.js dashboard
-         one endpoint, every model — AI Credit metering + per-key quota
-  - 🖥️  Building Hermes Panel — self-hosted VPS control panel for Laravel projects
-  - 🛒  Shipping JadeNode — cloud infrastructure marketplace (Next.js + Laravel 12)
+<sub>App screens use sample data. Jagoan Tegalsari shows the design.</sub>
 
-next:
-  - 🦫  Go data plane — rewrite hot routing paths in Golang for max throughput at scale
-  - 🗄️  Explore new databases — Postgres internals, vector stores, real-time engines
-  - 🧠  Go deep on AI Engineering — agent orchestration, evals, usage metering
+## More Achievements
 
-learning:
-  - 🐹  Golang — for shipping scalable apps (Gin, gRPC, Clean Architecture)
-  - 🗃️  New databases — beyond MySQL/Postgres: Redis deep-dive, vectors, time-series
-  - 🤖  AI Engineering — LLM gateway patterns, token metering, RAG, evals
-  - ⚡  Backend patterns for scale — queues, caching, observability
-```
+| Category | Private product |
+| :--- | :--- |
+| **AI&nbsp;&amp;&nbsp;LLM** | Reviewer matching for journals, using embeddings and LLM reasoning |
+| **Education** | WhatsApp broadcast service for a university faculty |
+| **Healthcare** | Go rewrite of a veterinary hospital system (early stage) |
+| **Membership** | Member, event, and invoice portal for a professional association |
+
+**Open source:** [JadeNode](https://github.com/ZaganJade/JadeNode) (cloud marketplace) · [PR Warden](https://github.com/ZaganJade/Agents-Reviewer-Skills) (AI pull-request reviewer) · [E-Ticketing Helpdesk](https://github.com/ZaganJade/E-Ticketing_Helpdesk-MobileApp) (Flutter and Go) · [ResQ](https://github.com/ZaganJade/Hackathon-ResQ) (disaster response, redesign in progress)
+
+## Tech Stack
+
+<table>
+  <tr>
+    <td><b>Web</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
+      <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+      <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+      <img src="https://img.shields.io/badge/Vue-161B22?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue"/>
+      <img src="https://img.shields.io/badge/Inertia.js-161B22?style=flat-square&logo=inertia&logoColor=9553E9" alt="Inertia.js"/>
+      <img src="https://img.shields.io/badge/Livewire-161B22?style=flat-square&logo=livewire&logoColor=FB70A9" alt="Livewire"/>
+      <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"/>
+      <img src="https://img.shields.io/badge/Three.js-161B22?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
+      <img src="https://img.shields.io/badge/GSAP-161B22?style=flat-square&logo=gsap&logoColor=0AE448" alt="GSAP"/>
+      <img src="https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=02A9F4" alt="Flutter"/>
+      <img src="https://img.shields.io/badge/Dart-161B22?style=flat-square&logo=dart&logoColor=0FA8E0" alt="Dart"/>
+      <img src="https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=34A853" alt="Android"/>
+      <img src="https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Laravel-161B22?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel"/>
+      <img src="https://img.shields.io/badge/NestJS-161B22?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS"/>
+      <img src="https://img.shields.io/badge/Fastify-161B22?style=flat-square&logo=fastify&logoColor=white" alt="Fastify"/>
+      <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"/>
+      <img src="https://img.shields.io/badge/Go-161B22?style=flat-square&logo=go&logoColor=00ADD8" alt="Go"/>
+      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
+      <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis"/>
+      <img src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase"/>
+      <img src="https://img.shields.io/badge/Prisma-161B22?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
+      <img src="https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=0F80CC" alt="SQLite"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI&nbsp;&amp;&nbsp;LLM</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/OpenAI-161B22?style=flat-square" alt="OpenAI"/>
+      <img src="https://img.shields.io/badge/Claude-161B22?style=flat-square&logo=claude&logoColor=D97757" alt="Claude"/>
+      <img src="https://img.shields.io/badge/Gemini-161B22?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini"/>
+      <img src="https://img.shields.io/badge/OpenRouter-161B22?style=flat-square&logo=openrouter&logoColor=94A3B8" alt="OpenRouter"/>
+      <img src="https://img.shields.io/badge/MCP-161B22?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
+      <img src="https://img.shields.io/badge/Embeddings-161B22?style=flat-square" alt="Embeddings"/>
+      <img src="https://img.shields.io/badge/YOLO-161B22?style=flat-square&logo=yolo&logoColor=00FFFF" alt="YOLO"/>
+      <img src="https://img.shields.io/badge/ONNX-161B22?style=flat-square&logo=onnx&logoColor=B0B7BF" alt="ONNX"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux"/>
+      <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker"/>
+      <img src="https://img.shields.io/badge/Kubernetes-161B22?style=flat-square&logo=kubernetes&logoColor=326CE5" alt="Kubernetes"/>
+      <img src="https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx"/>
+      <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions"/>
+      <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+      <img src="https://img.shields.io/badge/cPanel-161B22?style=flat-square&logo=cpanel&logoColor=FF6C2C" alt="cPanel"/>
+      <img src="https://img.shields.io/badge/aaPanel-161B22?style=flat-square" alt="aaPanel"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -371,57 +185,12 @@ learning:
 
 ---
 
-<!-- ========================================================= -->
-<!--                   CONTRIBUTION SNAKE                      -->
-<!-- ========================================================= -->
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f40d/512.gif" width="26"/> &nbsp;Contribution Snake
-
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/ZaganJade/ZaganJade/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaganJade/ZaganJade/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZaganJade/ZaganJade/output/github-contribution-grid-snake.svg"/>
-  <img alt="snake animation" src="https://raw.githubusercontent.com/ZaganJade/ZaganJade/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+  <img src="https://raw.githubusercontent.com/ZaganJade/ZaganJade/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph animation"/>
 </picture>
 
----
+## Let's Connect
 
-<!-- ========================================================= -->
-<!--                        CONNECT                            -->
-<!-- ========================================================= --->
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f310/512.gif" width="26"/> &nbsp;Let's Connect
-
-<p align="center">
-  <a href="https://ikhsan.vibedev.web.id" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://www.linkedin.com/in/muhammad-ikhsanudin-arsalan-b60869288/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://www.instagram.com/zagan_ftr.tech/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>&nbsp;
-  <a href="mailto:ikhsanarsalan@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://github.com/ZaganJade">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <sub>💬 Open for collaboration, freelance, and open-source project — ping me any time.</sub>
-</p>
-
----
-
-<!-- ========================================================= -->
-<!--                    QUOTE + FOOTER                         -->
-<!-- ========================================================= -->
-<p align="center">
-  <img src="assets/quote.svg" alt="random dev quote"/>
-</p>
-
-<p align="center">
-  <b>☕ I code better after coffee &nbsp;·&nbsp; 🌙 I break things better after midnight</b>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer"/>
+I'm open to collaboration, freelance work, and open-source projects. Email me at **[ikhsanarsalan@gmail.com](mailto:ikhsanarsalan@gmail.com)**, or find me on [LinkedIn](https://www.linkedin.com/in/muhammad-ikhsanudin-arsalan-29a03b403/) and [Instagram](https://www.instagram.com/zagan_ftr.tech/).
