@@ -191,6 +191,17 @@ One panel for every Laravel project on a VPS: database, files, terminal, queues,
   <img src="https://raw.githubusercontent.com/ZaganJade/ZaganJade/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph animation"/>
 </picture>
 
-## Let's Connect
+<p align="center">
+  <a href="mailto:ikhsanarsalan@gmail.com"><img src="assets/contact.svg" width="100%" alt="Let's talk. ikhsanarsalan@gmail.com, zaganrouter.cloud"/></a>
+</p>
 
-I'm open to collaboration, freelance work, and open-source projects. Email me at **[ikhsanarsalan@gmail.com](mailto:ikhsanarsalan@gmail.com)**, or find me on [LinkedIn](https://www.linkedin.com/in/muhammad-ikhsanudin-arsalan-29a03b403/) and [Instagram](https://www.instagram.com/zagan_ftr.tech/).
+<p align="center">
+  Open to freelance work, collaboration, and open-source projects.
+</p>
+
+<p align="center">
+  <a href="mailto:ikhsanarsalan@gmail.com"><img src="https://img.shields.io/badge/Email-1458E8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/muhammad-ikhsanudin-arsalan-29a03b403/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/zagan_ftr.tech/"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://ikhsan.vibedev.web.id"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge" alt="Portfolio"/></a>
+</p>
