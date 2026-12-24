@@ -11,106 +11,65 @@
 
 ## About Me
 
-I'm **Muhammad Ikhsanudin Arsalan**, also known as **Zagan Jade**, a full-stack engineer from Indonesia. I'm the founder and developer of **[zaganrouter.cloud](https://zaganrouter.cloud)**, an AI API gateway that puts models from many providers behind one endpoint.
+I'm **Muhammad Ikhsanudin Arsalan**, a full-stack engineer from Indonesia and the founder and developer of **[zaganrouter.cloud](https://zaganrouter.cloud)**. I build web apps, mobile apps, and LLM products, and I run the servers behind them.
 
-I work across the whole product: the database schema, the API, the web and mobile apps, the LLM integration, and the servers it all runs on.
+## Featured Work
 
-## Founder of ZaganRouter
+### AI & LLM
 
-ZaganRouter gives developers GPT, Claude, Qwen, DeepSeek, GLM, and other models through one endpoint. Code that already uses the OpenAI or Anthropic SDK only needs a new base URL and API key.
+<a href="https://zaganrouter.cloud"><img src="assets/work/zaganrouter.webp" width="100%" alt="ZaganRouter home page: one endpoint for every AI model"/></a>
 
-I started it in June 2026 and have since made 850+ commits and shipped 110+ successful production deploys.
+**[ZaganRouter](https://zaganrouter.cloud)** · Founder & Developer<br/>
+GPT, Claude, Qwen, DeepSeek, GLM, and more through one endpoint and one API key. 850+ commits and 110+ production deploys since June 2026.<br/>
+<sub>Next.js · NestJS · Fastify · Go · PostgreSQL · Redis</sub>
 
-| Area | What I built |
-| :--- | :--- |
-| **AI gateway** | A stateless Fastify service that streams responses, normalizes every provider to one format, and switches routes when a provider fails or hits a rate limit |
-| **Usage and billing** | Token-based AI Credits, subscriptions, and per-key quotas enforced atomically in Redis |
-| **Product** | A Next.js customer dashboard and admin panel, a NestJS control API, AI chat with tool calling, and a realtime community forum in Go |
-| **Operations** | Docker Compose behind Nginx on a VPS, with GitHub Actions running tests, security scans, image builds, and deploys |
+### Mobile
 
-Next, I'm moving the gateway's busiest request path to Go.
+<p><img src="assets/work/jagoan-tegalsari.webp" width="100%" alt="Jagoan Tegalsari app screens: inspection dashboard, risk map, area detail, and inspection result"/></p>
 
-## What I Do
+**Jagoan Tegalsari** · Team project, in development<br/>
+Field app for mosquito-larvae inspections, with offline sync, a risk heatmap, and AI photo detection.<br/>
+<sub>Flutter · Go · PostgreSQL · YOLO</sub>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Full-Stack Web</b><br/>
-      SaaS dashboards, marketplaces, and public-service portals built with Next.js, React, Vue, Laravel, NestJS, and Go.
-    </td>
-    <td width="50%" valign="top">
-      <b>Mobile Development</b><br/>
-      Flutter apps backed by Go APIs, including offline sync, camera capture, and maps.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>AI &amp; LLM Integration</b><br/>
-      LLMs in production: multi-provider routing, streaming, token metering, tool calling, embedding search, and AI agents for code review.
-    </td>
-    <td width="50%" valign="top">
-      <b>DevOps &amp; Servers</b><br/>
-      Linux VPS management, Docker, Nginx and TLS, CI/CD pipelines, database backups, and monitoring.
-    </td>
-  </tr>
-</table>
-
-## Achievements
-
-Selected products from my private repositories. The source is closed, so they are listed without links.
-
-| Category | Product |
-| :--- | :--- |
-| **AI&nbsp;&amp;&nbsp;LLM** | **Journal Reviewer Matching**<br/>Finds suitable reviewers for a paper using embedding similarity, then has an LLM explain each top match.<br/><sub>Laravel · Gemini · OpenAI</sub> |
-| **Mobile&nbsp;&amp;&nbsp;Vision** | **Jagoan Tegalsari** (in active development)<br/>Android app for mosquito-larvae inspections, with offline sync, a risk heatmap, and larvae detection from photos.<br/><sub>Flutter · Go · PostgreSQL · YOLO</sub> |
-| **Government** | **DESAKTA**<br/>Lets residents request village letters online; staff verify them and issue signed PDFs with a full audit trail.<br/><sub>Laravel · Vue · MySQL</sub> |
-| **Healthcare** | **SIM-RSHP** (early stage)<br/>Rewrite of a veterinary teaching hospital's legacy system as a modular Go backend.<br/><sub>Go · MySQL</sub> |
-| **Education** | **WhatsApp Broadcast Service**<br/>Scheduled campaigns and direct messages for a university faculty, with campus SSO, throttling, and delivery reports.<br/><sub>Laravel · Vue · Redis</sub> |
-| **Membership** | **Association Member Portal**<br/>OTP login, member registration, events, invoices, and payment verification for a professional association.<br/><sub>Laravel · MySQL</sub> |
-| **Finance** | **SIKAS Syariah** (released, v2.2.2)<br/>Offline Windows bookkeeping app for small businesses, with cash flow, product costing, and PDF reports.<br/><sub>Python · Qt · SQLite</sub> |
-
-<sub>Jagoan Tegalsari, DESAKTA, and SIKAS Syariah are team projects in which I have the most commits.</sub>
-
-## Open Source
+### Full-Stack
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ZaganJade/JadeNode"><b>JadeNode</b></a><br/>
-      Cloud marketplace where customers order, pay for, and manage VPS resources. <a href="https://jadenode.vibedev.web.id">Live site</a><br/>
-      <sub>Next.js 15 · Laravel 12 · PostgreSQL · Redis · Midtrans</sub>
+      <img src="assets/work/desakta.webp" width="100%" alt="DESAKTA admin dashboard with request counts and recent activity"/><br/>
+      <b>DESAKTA</b> · Team project<br/>
+      Village letters requested online and issued as signed PDFs.<br/>
+      <sub>Laravel · Vue · MySQL</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ZaganJade/Server_Hermes-Panel"><b>Hermes Panel</b></a><br/>
-      Self-hosted panel for running several Laravel projects on one VPS: database, files, terminal, queues, and logs.<br/>
-      <sub>Laravel 13 · Alpine.js · Tailwind CSS 4</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ZaganJade/Agents-Reviewer-Skills"><b>PR Warden</b></a><br/>
-      AI agent setup that reviews open pull requests on a schedule and reports back, with merge rights kept under owner control.<br/>
-      <sub>Python · Hermes Agent · BMAD skills</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ZaganJade/Mecca-Store"><b>Mecca Store</b></a><br/>
-      Direct-sales store with checkout, stock, returns, reseller pricing, and analytics. Team project.<br/>
-      <sub>Laravel 13 · React 19 · Inertia 3 · MySQL</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ZaganJade/E-Ticketing_Helpdesk-MobileApp"><b>E-Ticketing Helpdesk</b></a><br/>
-      Mobile helpdesk for IT support tickets, with role-based dashboards and a Clean Architecture API.<br/>
-      <sub>Flutter · Go · Supabase</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ZaganJade/Hackathon-ResQ"><b>ResQ</b></a><br/>
-      Disaster-response platform fed by BMKG data, built with a team for a hackathon. <a href="https://resq.vibedev.web.id">Live site</a><br/>
-      <sub>Laravel 12 · Python · Docker · Kubernetes</sub>
+      <img src="assets/work/sikas-syariah.webp" width="100%" alt="SIKAS Syariah dashboard with balance, cash flow, and recent transactions"/><br/>
+      <b>SIKAS Syariah</b> · Team project, v2.2.2<br/>
+      Offline Windows bookkeeping for small businesses.<br/>
+      <sub>Python · Qt · SQLite</sub>
     </td>
   </tr>
 </table>
+
+### DevOps
+
+<a href="https://github.com/ZaganJade/Server_Hermes-Panel"><img src="assets/work/hermes-panel.webp" width="100%" alt="Hermes Panel landing page, a server panel for Laravel projects"/></a>
+
+**[Hermes Panel](https://github.com/ZaganJade/Server_Hermes-Panel)** · Open source<br/>
+One panel for every Laravel project on a VPS: database, files, terminal, queues, logs, and monitoring.<br/>
+<sub>Laravel · Alpine.js · Tailwind CSS</sub>
+
+<sub>App screens use sample data. Jagoan Tegalsari shows the design.</sub>
+
+## More Achievements
+
+| Category | Private product |
+| :--- | :--- |
+| **AI&nbsp;&amp;&nbsp;LLM** | Reviewer matching for journals, using embeddings and LLM reasoning |
+| **Education** | WhatsApp broadcast service for a university faculty |
+| **Healthcare** | Go rewrite of a veterinary hospital system (early stage) |
+| **Membership** | Member, event, and invoice portal for a professional association |
+
+**Open source:** [JadeNode](https://github.com/ZaganJade/JadeNode) (cloud marketplace) · [PR Warden](https://github.com/ZaganJade/Agents-Reviewer-Skills) (AI pull-request reviewer) · [E-Ticketing Helpdesk](https://github.com/ZaganJade/E-Ticketing_Helpdesk-MobileApp) (Flutter and Go) · [ResQ](https://github.com/ZaganJade/Hackathon-ResQ) (disaster response, redesign in progress)
 
 ## Tech Stack
 
