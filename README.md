@@ -17,7 +17,7 @@ I work across the whole product: the database schema, the API, the web and mobil
 
 ## Founder of ZaganRouter
 
-ZaganRouter gives developers one OpenAI-compatible endpoint for OpenAI, Anthropic, Gemini, Z.AI, MiniMax, OpenRouter, and Nous Research. Code that already uses the OpenAI SDK only needs a new base URL and API key.
+ZaganRouter gives developers GPT, Claude, Qwen, DeepSeek, GLM, and other models through one endpoint. Code that already uses the OpenAI or Anthropic SDK only needs a new base URL and API key.
 
 I started it in June 2026 and have since made 850+ commits and shipped 110+ successful production deploys.
 
